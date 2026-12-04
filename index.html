@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zawadi Boutique — Embu | Dresses, Shoes, Bags | Order On WhatsApp</title>
+<meta name="description" content="Best Boutique in Embu Town. Dresses, Ankara, Jeans, Shoes, Handbags. New Arrivals Weekly. Order on WhatsApp, Delivery in Embu + Nairobi.">
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <span>📍 Embu Town • Moi Avenue • Next to Naivas • 1st Floor</span>
+  <span>🚚 Delivery: Embu FREE over KSh 2,000 • Nairobi KSh 300</span>
+  <a href="tel:+254712345678">📞 0712 345 678</a>
+</div>
+
+<!-- HEADER -->
+<header class="header">
+  <a href="#" class="logo">ZAWADI <span>BOUTIQUE</span> <small>EMBU • FASHION • STYLE</small></a>
+  <nav class="nav">
+    <a href="#shop">Shop</a>
+    <a href="#new">New Arrivals</a>
+    <a href="#bridal">Bridal</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#visit">Visit Us</a>
+  </nav>
+  <a href="#shop" class="btn btn-black">🛍️ Shop Now</a>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <span class="hero-badge">✨ NEW ARRIVALS THIS WEEK — ANKARA JUST IN</span>
+    <h1>Dress Like<br>You Mean It.<br><span>Be Unforgettable.</span></h1>
+    <p>Latest Dresses, Ankara, Jeans, Heels & Bags — At Prices You Can Afford. See a dress you love? Order in 30 seconds on WhatsApp.</p>
+    <div class="hero-btns">
+      <a href="#shop" class="btn btn-black">🛍️ Shop Dresses</a>
+      <a href="https://wa.me/254712345678?text=Hi%20Zawadi%20Boutique!%20I%20saw%20a%20dress%20and%20I%20want%20to%20order." target="_blank" class="btn btn-whatsapp">💬 Order On WhatsApp</a>
+    </div>
+    <div class="hero-stats">
+      <div><b>500+</b><span>Dresses In Stock</span></div>
+      <div><b>4.9 ★</b><span>200+ Reviews</span></div>
+      <div><b>Same Day</b><span>Delivery in Embu</span></div>
+    </div>
+  </div>
+  <div class="hero-img">
+    <img src="images/boutique-hero.jpg" alt="Zawadi Boutique Embu Dresses" onerror="this.src='https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=900&q=80'">
+    <div class="hero-card">
+      <b>🔥 END MONTH SALE — 20% OFF</b>
+      <span>All Jeans + Tops — Until Sunday Only</span>
+      <a href="#shop">Shop Sale Now →</a>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<div class="trust">
+  <span>✅ Real Photos — What You See Is What You Get</span>
+  <span>✅ Sizes S - XXL Available</span>
+  <span>✅ Exchange If Size Is Wrong</span>
+  <span>✅ Pay M-Pesa Till / Cash</span>
+</div>
+
+<!-- CATEGORIES -->
+<section class="section" id="shop">
+  <p class="eyebrow">SHOP BY CATEGORY</p>
+  <h2>What Are You Looking For Today?</h2>
+  <div class="cat-tabs">
+    <button class="tab active" onclick="showCat('all',this)">All</button>
+    <button class="tab" onclick="showCat('dresses',this)">👗 Dresses</button>
+    <button class="tab" onclick="showCat('ankara',this)">👗 Ankara</button>
+    <button class="tab" onclick="showCat('jeans',this)">👖 Jeans & Tops</button>
+    <button class="tab" onclick="showCat('shoes',this)">👠 Shoes & Bags</button>
+  </div>
+
+  <div class="shop-grid">
+    <!-- DRESS 1 -->
+    <div class="product" data-cat="dresses"><div class="prod-img"><img src="images/dress-1.jpg" onerror="this.src='https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&q=80'"><span class="badge">NEW</span></div><div class="prod-body"><h3>Red Ankara Dress</h3><p>Elegant • Wedding / Party</p><div class="stars">★★★★★ (42)</div><div class="prod-foot"><b>KSh 2,500 <s>KSh 3,000</s></b><span>Sizes: S, M, L</span></div><button onclick="orderDress('Red Ankara Dress',2500,'M')">Order On WhatsApp →</button></div></div>
+    <!-- DRESS 2 -->
+    <div class="product" data-cat="dresses"><div class="prod-img"><img src="images/dress-2.jpg" onerror="this.src='https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=600&q=80'"><span class="badge sale">SALE -20%</span></div><div class="prod-body"><h3>Black Party Dress</h3><p>Classy • Dinner / Date</p><div class="stars">★★★★★ (38)</div><div class="prod-foot"><b>KSh 2,000 <s>KSh 2,500</s></b><span>Sizes: S, M, L, XL</span></div><button onclick="orderDress('Black Party Dress',2000,'M')">Order On WhatsApp →</button></div></div>
+    <!-- DRESS 3 -->
+    <div class="product" data-cat="ankara"><div class="prod-img"><img src="images/dress-3.jpg" onerror="this.src='https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600&q=80'"><span class="badge">NEW</span></div><div class="prod-body"><h3>Ankara Maxi Dress</h3><p>Flowing • Church / Event</p><div class="stars">★★★★★ (51)</div><div class="prod-foot"><b>KSh 2,800</b><span>Sizes: M, L, XL</span></div><button onclick="orderDress('Ankara Maxi Dress',2800,'L')">Order On WhatsApp →</button></div></div>
+    <!-- DRESS 4 -->
+    <div class="product" data-cat="dresses"><div class="prod-img"><img src="images/dress-4.jpg" onerror="this.src='https://images.unsplash.com/photo-1509631179647-0177331693ae?w=600&q=80'"></div><div class="prod-body"><h3>Floral Summer Dress</h3><p>Light • Casual / Picnic</p><div class="stars">★★★★☆ (29)</div><div class="prod-foot"><b>KSh 1,800</b><span>Sizes: S, M, L</span></div><button onclick="orderDress('Floral Summer Dress',1800,'M')">Order On WhatsApp →</button></div></div>
+    <!-- DRESS 5 -->
+    <div class="product" data-cat="jeans"><div class="prod-img"><img src="images/dress-5.jpg" onerror="this.src='https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600&q=80'"><span class="badge sale">SALE</span></div><div class="prod-body"><h3>High-Waist Jeans</h3><p>Stretch • All Sizes</p><div class="stars">★★★★★ (67)</div><div class="prod-foot"><b>KSh 1,500 <s>KSh 1,800</s></b><span>Sizes: 28 - 38</span></div><button onclick="orderDress('High-Waist Jeans',1500,'32')">Order On WhatsApp →</button></div></div>
+    <!-- DRESS 6 -->
+    <div class="product" data-cat="jeans"><div class="prod-img"><img src="images/dress-6.jpg" onerror="this.src='https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&q=80'"></div><div class="prod-body"><h3>White Crop Top</h3><p>Trendy • With Jeans / Skirt</p><div class="stars">★★★★★ (33)</div><div class="prod-foot"><b>KSh 800</b><span>Sizes: S, M, L</span></div><button onclick="orderDress('White Crop Top',800,'M')">Order On WhatsApp →</button></div></div>
+    <!-- SHOES -->
+    <div class="product" data-cat="shoes"><div class="prod-img"><img src="images/shoe-1.jpg" onerror="this.src='https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600&q=80'"><span class="badge">NEW</span></div><div class="prod-body"><h3>Block Heels — Nude</h3><p>Comfortable • Wedding / Office</p><div class="stars">★★★★★ (44)</div><div class="prod-foot"><b>KSh 1,800</b><span>Sizes: 37 - 42</span></div><button onclick="orderDress('Block Heels Nude',1800,'39')">Order On WhatsApp →</button></div></div>
+    <!-- BAG -->
+    <div class="product" data-cat="shoes"><div class="prod-img"><img src="images/bag-1.jpg" onerror="this.src='https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600&q=80'"></div><div class="prod-body"><h3>Luxury Handbag — Black</h3><p>Elegant • Daily / Party</p><div class="stars">★★★★★ (58)</div><div class="prod-foot"><b>KSh 1,200</b><span>1 Piece Left</span></div><button onclick="orderDress('Luxury Handbag Black',1200,'One Size')">Order On WhatsApp →</button></div></div>
+  </div>
+
+  <div class="center">
+    <p class="small">Can't find your size? WhatsApp us — we can order for you or suggest similar.</p>
+    <a href="https://wa.me/254712345678?text=Hi!%20I%20am%20looking%20for%20a%20dress%20in%20Size%20M%20under%20KSh%202000." target="_blank" class="btn btn-whatsapp">💬 Ask For Your Size / Style</a>
+  </div>
+</section>
+
+<!-- FULL LOOK / OUTFIT -->
+<section class="section light" id="new">
+  <p class="eyebrow">COMPLETE LOOK — SAVE MONEY</p>
+  <h2>Full Outfit — Dress + Heels + Bag</h2>
+  <p class="sub">Buy full look, save KSh 500. We style you.</p>
+  <div class="outfit">
+    <img src="images/boutique-hero.jpg" onerror="this.src='https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&q=80'">
+    <div>
+      <h3>🔥 Graduation Look — KSh 5,500 Only</h3>
+      <p>Dress KSh 2,500 + Heels KSh 1,800 + Bag KSh 1,200 = <s>KSh 5,500</s> <b>KSh 5,000</b> — You save KSh 500!</p>
+      <ul class="check">
+        <li>✅ Dress, Heels & Bag matched by us</li>
+        <li>✅ Free styling advice</li>
+        <li>✅ Delivery in Embu same day</li>
+      </ul>
+      <a href="https://wa.me/254712345678?text=Hi!%20I%20want%20the%20Full%20Graduation%20Look%20KSh%205000." target="_blank" class="btn btn-black">Get Full Look →</a>
+    </div>
+  </div>
+</section>
+
+<!-- BRIDAL -->
+<section class="section" id="bridal">
+  <p class="eyebrow">BRIDAL & OCCASION</p>
+  <h2>Wedding & Graduation Dresses</h2>
+  <p class="sub">Your big day deserves a perfect dress. Book a fitting.</p>
+  <div class="grid-3">
+    <div class="card"><h3>👰 Wedding Gowns</h3><p>White gowns, bridesmaids dresses, mother of bride. From KSh 8,000.</p><b>From KSh 8,000</b><br><a href="#visit" class="link">Book Fitting →</a></div>
+    <div class="card"><h3>🎓 Graduation Dresses</h3><p>Elegant, classy, photo-ready. Most popular in Embu. From KSh 2,000.</p><b>From KSh 2,000</b><br><a href="#visit" class="link">Book Fitting →</a></div>
+    <div class="card"><h3>🎉 Party Dresses</h3><p>Birthday, dinner, ruracio, baby shower. Look stunning. From KSh 1,800.</p><b>From KSh 1,800</b><br><a href="#visit" class="link">Book Fitting →</a></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section light">
+  <div class="about">
+    <img src="images/shop-inside.jpg" onerror="this.src='https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80'">
+    <div>
+      <p class="eyebrow">ABOUT ZAWADI</p>
+      <h2>We Don't Just Sell Dresses.<br>We Sell Confidence.</h2>
+      <p>Zawadi Boutique started in Embu with 20 dresses and a dream — to make every lady in Embu feel beautiful without breaking the bank. Today we serve 200+ ladies every week.</p>
+      <ul class="check"><li>✅ Real photos — no fake pictures</li><li>✅ Fair prices — same price in shop & online</li><li>✅ We help you choose size & style</li><li>✅ Exchange if size is wrong</li></ul>
+      <div class="owner"><img src="images/owner-boutique.jpg" onerror="this.src='https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80'"><div><b>Grace Wanjiru — Founder</b><span>“Every lady deserves to feel beautiful.”</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section" id="reviews">
+  <p class="eyebrow">LOVED BY EMBU</p>
+  <h2>What Our Customers Say</h2>
+  <div class="grid-3">
+    <div class="review"><div>★★★★★</div><p>“I bought my graduation dress here. Everyone asked where I got it! The dress in photo is exactly what I got. No disappointment.”</p><b>— Mercy, Embu University</b><span>Graduation Dress</span></div>
+    <div class="review"><div>★★★★★</div><p>“I am in Nairobi, I ordered on WhatsApp, dress arrived in 1 day via courier. Perfect fit, perfect quality. I will order again.”</p><b>— Sarah, Nairobi</b><span>Ankara Dress</span></div>
+    <div class="review"><div>★★★★★</div><p>“I sent a photo of a dress I wanted, they found it for me in 2 days. Best boutique in Embu, I tell all my friends.”</p><b>— Jane, Embu</b><span>Party Dress</span></div>
+  </div>
+</section>
+
+<!-- VISIT / BOOK FITTING -->
+<section class="section booking" id="visit">
+  <div class="booking-box">
+    <div>
+      <p class="eyebrow">VISIT US / BOOK FITTING</p>
+      <h2>Come Try It On.<br>Or Order Online.</h2>
+      <p>Fill form — we will confirm on WhatsApp. Or walk in, we will help you choose.</p>
+      <div class="booking-info">
+        <p>📍 <b>Embu Town, Moi Avenue, Next to Naivas, 1st Floor</b></p>
+        <p>📞 <b>0712 345 678</b> — Call / WhatsApp</p>
+        <p>🕒 <b>Mon - Sat: 8:30am - 8pm • Sun: 11am - 5pm</b></p>
+        <p>🚚 <b>Delivery: Embu FREE over KSh 2,000 • Nairobi KSh 300</b></p>
+      </div>
+      <a href="https://wa.me/254712345678?text=Hi%20Zawadi!%20I%20want%20to%20book%20a%20fitting." target="_blank" class="btn btn-whatsapp">💬 Book Fitting On WhatsApp</a>
+    </div>
+    <form class="book-form" onsubmit="bookBoutique(event)">
+      <label>Your Name *</label><input id="bName" required placeholder="e.g. Jane Kamau">
+      <label>Phone / WhatsApp *</label><input id="bPhone" required placeholder="0712 345 678">
+      <label>What are you looking for? *</label>
+      <select id="bWant"><option>Graduation Dress</option><option>Wedding Gown</option><option>Party Dress</option><option>Ankara Dress</option><option>Jeans / Tops</option><option>Shoes / Bag</option><option>Full Outfit</option></select>
+      <label>Your Size</label><select id="bSize"><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option><option>Not Sure — Help Me</option></select>
+      <label>Budget</label><select id="bBudget"><option>Under KSh 1,500</option><option>KSh 1,500 - 2,500</option><option>KSh 2,500 - 5,000</option><option>Over KSh 5,000</option></select>
+      <label>When do you need it?</label><input id="bDate" type="date">
+      <button type="submit" class="btn btn-black">✅ Send → WhatsApp</button>
+      <p class="small">No payment now. We confirm dress + size + delivery on WhatsApp.</p>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div><b class="logo">ZAWADI <span>BOUTIQUE</span></b><p>Embu's most loved boutique. Dresses, Shoes, Bags — At prices you can afford.</p><p>★★★★★ 4.9 — 200+ Reviews</p></div>
+    <div><b>Quick Links</b><br><a href="#shop">Shop</a><br><a href="#new">New Arrivals</a><br><a href="#bridal">Bridal</a><br><a href="#visit">Book Fitting</a></div>
+    <div><b>Contact</b><br>📍 Embu Town, Moi Avenue<br>📞 0712 345 678<br>💬 WhatsApp: 0712 345 678<br>🕒 Mon - Sat: 8:30am - 8pm</div>
+  </div>
+  <p class="copy">© 2026 Zawadi Boutique — Embu • Made with ❤️ by Jay Pee Digital Skill Hub • <a href="https://maps.google.com/?q=Embu+Town" target="_blank">📍 Find Us On Google Maps</a></p>
+</footer>
+
+<a href="https://wa.me/254712345678?text=Hi%20Zawadi!%20I%20want%20to%20order." target="_blank" class="float-wa">💬</a>
+
+<script>
+function showCat(cat,btn){
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.product').forEach(p=>{
+    if(cat==='all' || p.dataset.cat===cat) p.style.display='block';
+    else p.style.display='none';
+  });
+}
+function orderDress(name,price,size){
+  const msg=`Hi Zawadi Boutique! 🛍️ I want to order:%0A%0ADress: ${encodeURIComponent(name)}%0APrice: KSh ${price}%0ASize: ${encodeURIComponent(size)}%0A%0AIs it available? My location: `;
+  window.open('https://wa.me/254712345678?text='+msg,'_blank');
+}
+function bookBoutique(e){
+  e.preventDefault();
+  const name=document.getElementById('bName').value.trim();
+  const phone=document.getElementById('bPhone').value.trim();
+  const want=document.getElementById('bWant').value;
+  const size=document.getElementById('bSize').value;
+  const budget=document.getElementById('bBudget').value;
+  const date=document.getElementById('bDate').value;
+  const msg=`Hi Zawadi Boutique! 🛍️ New Fitting / Order:%0A%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0AWant: ${encodeURIComponent(want)}%0ASize: ${encodeURIComponent(size)}%0ABudget: ${encodeURIComponent(budget)}%0ADate Needed: ${encodeURIComponent(date)}%0A%0APlease help me choose.`;
+  window.open('https://wa.me/254712345678?text='+msg,'_blank');
+}
+</script>
+</body>
+</html>
